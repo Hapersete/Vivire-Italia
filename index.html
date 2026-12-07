@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vivere Italia — Descubre Italia</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="site-header">
+  <nav class="nav" aria-label="Navegación principal">
+    <a class="brand" href="index.html">
+      <img loading="lazy" class="brand-logo" src="icons/historia.svg" alt="">
+      <span><strong>VIVERE ITALIA</strong><small>Historia, Cultura y Tradición</small></span>
+    </a>
+    <div class="nav-links">
+      <a class="active" href="index.html" aria-current="page">Inicio</a>
+      <a href="historia.html">Historia</a>
+      <a href="tradiciones.html">Cultura</a>
+      <div class="nav-dropdown"><a class="dropdown-trigger" href="#explorar-menu" aria-haspopup="true" aria-expanded="false">Explorar <span aria-hidden="true">▾</span></a><div class="dropdown-menu" id="explorar-menu"><a href="historia.html">Historia y legado</a><a href="tradiciones.html">Vida y tradiciones</a><a href="index.html#regiones">Regiones de Italia</a></div></div>
+      <a href="#regiones">Regiones</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <div class="langs" aria-label="Selector de idioma"><a class="active" href="#">ES</a><a href="#">EN</a></div>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="hero-art" aria-hidden="true"></div>
+    <div class="hero-box">
+      <div class="kicker">Historia · Cultura · Tradición</div>
+      <h1>Descubre Italia</h1>
+      <p>Un recorrido por su historia, cultura y tradición, desde las ciudades antiguas hasta las costumbres que siguen dando forma a la vida cotidiana.</p>
+      <a class="btn" href="#explora">Comenzar el recorrido</a>
+    </div>
+  </section>
+
+
+  <section class="welcome-panel" aria-live="polite" aria-atomic="true">
+    <p id="welcome-message">Bienvenido a VIVERE ITALIA. Explora la historia y la cultura del país.</p>
+    <div class="welcome-language" aria-label="Idioma del mensaje">
+      <button type="button" class="language-button is-active" data-language="es" aria-pressed="true">ES</button>
+      <button type="button" class="language-button" data-language="en" aria-pressed="false">EN</button>
+    </div>
+  </section>
+
+  <section class="section visual-slider-section" aria-label="Galería destacada de Italia">
+    <div class="section-head"><h2>Postales de Italia</h2><p>Un recorrido visual por algunos lugares que forman parte de su patrimonio.</p></div>
+    <div class="visual-slider" id="italia-slider" aria-roledescription="carrusel">
+      <div class="slider-track">
+        <figure class="slider-slide is-active">
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Colosseum_of_Rome%2C_Italy.jpg/1280px-Colosseum_of_Rome%2C_Italy.jpg" alt="Vista exterior del Coliseo de Roma">
+          <figcaption>Roma · El legado de la Antigüedad</figcaption>
+        </figure>
+        <figure class="slider-slide">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/c/c9/PiazzaIta.jpg" alt="Plaza italiana rodeada de edificios históricos">
+          <figcaption>Plazas italianas · Espacios de encuentro</figcaption>
+        </figure>
+        <figure class="slider-slide">
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Canal_Grande_%28Venice%29.jpg/1280px-Canal_Grande_%28Venice%29.jpg" alt="Canal Grande de Venecia y sus edificios históricos">
+          <figcaption>Venecia · Patrimonio y vida urbana</figcaption>
+        </figure>
+      </div>
+      <div class="slider-controls">
+        <button type="button" class="slider-button" data-slider-prev aria-label="Imagen anterior">‹</button>
+        <div class="slider-dots" aria-label="Seleccionar imagen">
+          <button type="button" class="slider-dot is-active" data-slide-to="0" aria-label="Mostrar imagen 1" aria-pressed="true"></button>
+          <button type="button" class="slider-dot" data-slide-to="1" aria-label="Mostrar imagen 2" aria-pressed="false"></button>
+          <button type="button" class="slider-dot" data-slide-to="2" aria-label="Mostrar imagen 3" aria-pressed="false"></button>
+        </div>
+        <button type="button" class="slider-button" data-slider-next aria-label="Imagen siguiente">›</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="explora">
+    <div class="section-head">
+      <h2>Explora la ciudad</h2>
+      <p>Selecciona un lugar para comenzar tu viaje cultural por los grandes temas que construyen la identidad italiana.</p>
+    </div>
+    <div class="city-grid">
+      <article class="culture-card">
+        <img loading="lazy" class="icon" src="icons/historia.svg" alt="">
+        <h3>Historia</h3>
+        <p>Roma, el Renacimiento, la unificación y otros procesos históricos dejaron una huella visible en las ciudades y en la cultura italiana.</p>
+        <a class="mini-link" href="historia.html">Explorar</a>
+      </article>
+      <article class="culture-card">
+        <img loading="lazy" class="icon" src="icons/filosofia.svg" alt="">
+        <h3>Filosofía</h3>
+        <p>El pensamiento clásico y humanista ayudó a formar ideas sobre la política, el conocimiento, el arte y la vida en sociedad.</p>
+        <a class="mini-link" href="historia.html#filosofia">Explorar</a>
+      </article>
+      <article class="culture-card">
+        <img loading="lazy" class="icon" src="icons/religion.svg" alt="">
+        <h3>Religión</h3>
+        <p>La fe ha influido durante siglos en iglesias, basílicas, obras artísticas, celebraciones y espacios públicos.</p>
+        <a class="mini-link" href="historia.html#religion">Explorar</a>
+      </article>
+      <article class="culture-card">
+        <img loading="lazy" class="icon" src="icons/conflictos.svg" alt="">
+        <h3>Conflictos</h3>
+        <p>Las guerras, divisiones y procesos de unificación transformaron territorios y ciudades y forman parte de su memoria histórica.</p>
+        <a class="mini-link" href="historia.html#conflictos">Explorar</a>
+      </article>
+      <article class="culture-card">
+        <img loading="lazy" class="icon" src="icons/cafe.svg" alt="">
+        <h3>Vida y tradiciones</h3>
+        <p>Gastronomía, café, plazas, festividades, diseño y movilidad muestran cómo el patrimonio también se expresa en la vida diaria.</p>
+        <a class="mini-link" href="tradiciones.html">Explorar</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="section map-section" id="regiones">
+    <div class="section-head">
+      <h2>Recorre Italia</h2>
+      <p>El territorio es parte de la historia: cada región reúne paisajes, ciudades, dialectos, sabores y tradiciones propias.</p>
+    </div>
+    <div class="map-layout">
+      <div class="map-frame">
+        <img loading="lazy" class="map-image" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Italy_map_with_regions.svg/960px-Italy_map_with_regions.svg.png" alt="Mapa ilustrado de Italia con puntos de recorrido">
+      </div>
+      <div class="map-copy">
+        <p class="quote">Italia no es solo un lugar en el mapa, es una historia que se vive en cada rincón.</p>
+        <p>El recorrido conecta algunos de los lugares que ayudan a reconocer la diversidad del país: Roma y su herencia antigua, Florencia y el Renacimiento, Venecia y su relación con el agua, Nápoles y la vida de sus plazas, y Sicilia como expresión de la diversidad del sur.</p>
+        <div class="city-points">
+          <span class="point">Roma</span><span class="point">Florencia</span><span class="point">Venecia</span><span class="point">Nápoles</span><span class="point">Sicilia</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <h2>Elementos que forman la identidad</h2>
+      <p>Arquitectura, espacios públicos y objetos cotidianos permiten relacionar el pasado con la experiencia italiana contemporánea.</p>
+    </div>
+    <div class="photo-grid">
+      <article class="photo-card"><img loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Colosseum_of_Rome%2C_Italy.jpg/1280px-Colosseum_of_Rome%2C_Italy.jpg" alt="Fotografía del Coliseo de Roma"><div class="body"><h3>Arquitectura y legado</h3><p>El patrimonio romano permite entender la dimensión histórica de Italia y su influencia en la arquitectura posterior.</p></div></article>
+      <article class="photo-card"><img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/c/c9/PiazzaIta.jpg" alt="Fotografía de una plaza italiana"><div class="body"><h3>Plazas y vida social</h3><p>La plaza es un espacio de encuentro donde arquitectura, comercio, conversación y celebraciones forman parte de la vida urbana.</p></div></article>
+      <article class="photo-card"><img loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Vespa.JPG/1280px-Vespa.JPG" alt="Fotografía de una Vespa"><div class="body"><h3>Vespa y movilidad</h3><p>La Vespa se convirtió en un símbolo del diseño italiano y de una forma de desplazarse asociada a la vida de las ciudades.</p></div></article>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="contacto">
+  <div class="footer-inner">
+    <div><h3>VIVERE ITALIA</h3><p>Explora la belleza, la historia y la cultura de Italia.</p></div>
+    <div><h3>Navegación</h3><p><a href="index.html">Inicio</a></p><p><a href="historia.html">Historia</a></p><p><a href="tradiciones.html">Cultura</a></p><p><a href="#regiones">Regiones</a></p></div>
+    <div><h3>Recursos</h3><p>Galería</p><p>Mapa del sitio</p><p>Preguntas frecuentes</p></div>
+    <div><h3>Idioma</h3><p>ES | EN</p></div>
+  </div>
+  <div class="copyright">© 2026 Vivere Italia</div>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>

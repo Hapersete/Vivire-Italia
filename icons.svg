@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500">
+<rect width="760" height="500" fill="#fbf8f1"/>
+<text x="40" y="52" font-family="Georgia,serif" font-size="30" fill="#5d493b">Vivere Italia · Iconos</text>
+<g font-family="Arial,sans-serif" font-size="14" fill="#292724" text-anchor="middle">
+<g transform="translate(80 95)"><rect width="120" height="145" fill="#fff" stroke="#c9c0b3"/><image href="icons/historia.svg" x="35" y="18" width="50" height="50"/><text x="60" y="98">Historia</text></g>
+<g transform="translate(220 95)"><rect width="120" height="145" fill="#fff" stroke="#c9c0b3"/><image href="icons/filosofia.svg" x="35" y="18" width="50" height="50"/><text x="60" y="98">Filosofía</text></g>
+<g transform="translate(360 95)"><rect width="120" height="145" fill="#fff" stroke="#c9c0b3"/><image href="icons/religion.svg" x="35" y="18" width="50" height="50"/><text x="60" y="98">Religión</text></g>
+<g transform="translate(500 95)"><rect width="120" height="145" fill="#fff" stroke="#c9c0b3"/><image href="icons/conflictos.svg" x="35" y="18" width="50" height="50"/><text x="60" y="98">Conflictos</text></g>
+<g transform="translate(80 270)"><rect width="120" height="145" fill="#fff" stroke="#c9c0b3"/><image href="icons/gastronomia.svg" x="35" y="18" width="50" height="50"/><text x="60" y="98">Gastronomía</text></g>
+<g transform="translate(220 270)"><rect width="120" height="145" fill="#fff" stroke="#c9c0b3"/><image href="icons/cafe.svg" x="35" y="18" width="50" height="50"/><text x="60" y="98">Café</text></g>
+<g transform="translate(360 270)"><rect width="120" height="145" fill="#fff" stroke="#c9c0b3"/><image href="icons/vespa.svg" x="35" y="18" width="50" height="50"/><text x="60" y="98">Vespa</text></g>
+<g transform="translate(500 270)"><rect width="120" height="145" fill="#fff" stroke="#c9c0b3"/><image href="icons/regiones.svg" x="35" y="18" width="50" height="50"/><text x="60" y="98">Regiones</text></g>
+</g></svg>
